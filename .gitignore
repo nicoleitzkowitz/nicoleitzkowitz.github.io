@@ -1,0 +1,11 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+/.quarto/
+
+CLAUDE.md
+
+.DS_Store
+**/.DS_Store

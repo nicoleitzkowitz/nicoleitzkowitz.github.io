@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Nicole Itzkowitz"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: cv.qmd
+        text: CV
+      - href: publications.qmd
+        text: Publications
+      - href: blog.qmd
+        text: Blog
+
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc: false

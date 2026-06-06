@@ -1,0 +1,198 @@
+---
+title: "Curriculum Vitae"
+toc: true
+---
+
+<a href="Itzkowitz_CV20260501.pdf" target="_blank" class="btn btn-outline-secondary btn-sm mb-4">Download PDF</a>
+
+## Education
+
+<div class="d-flex justify-content-between">
+  <div>**PhD, Epidemiology** <br> *Columbia University Mailman School of Public Health, New York NY, USA* <br> <small>Dissertation: Exposure to noise pollution and adverse birth outcomes in NYC <br> Supervisor: Dr. Andrew Rundle</small></div>
+  <div class="text-end text-muted">2022–Present</div>
+</div>
+
+<div class="d-flex justify-content-between mt-3">
+  <div>**MSc, Epidemiology** | GPA 4.03/5.00 <br> *The London School of Hygiene and Tropical Medicine, London, UK* <br> <small>Thesis: Emergency presentation of pancreatic cancer and survival in England: a population-based study <br> Supervisor: Dr. Camille Maringe</small></div>
+  <div class="text-end text-muted">2019–2020</div>
+</div>
+
+<div class="d-flex justify-content-between mt-3">
+  <div>**BA, Public Health** | GPA 3.43/4.00 <br> *University of Rochester, Rochester NY, USA* <br> <small>Minors: Biology, Studio Arts</small></div>
+  <div class="text-end text-muted">2012–2016</div>
+</div>
+
+## Research Experience
+
+<div class="d-flex justify-content-between">
+  <div>**Research Assistant**, Built Environment and Health Research Group <br> *Columbia University Mailman School of Public Health, New York NY, USA*</div>
+  <div class="text-end text-muted">2023–Present</div>
+</div>
+<small>Project: Identifying alcohol-related and built environment factors that can be modified to prevent pedestrian road traffic death <br> NIAAA grant no. 5R01AA028552-04; PI Andrew Rundle</small>
+
+<div class="d-flex justify-content-between mt-3">
+  <div>**Research Assistant**, Department of Epidemiology & Biostatistics <br> *Imperial College, London, UK*</div>
+  <div class="text-end text-muted">2021–2022</div>
+</div>
+<small>Project: Reduced noise Impacts of Short-Term Aircraft Noise and Cardiovascular Outcomes (RISTANCO) <br> NIHR award ID: 15/192/13; PI Anna Hansell</small>
+
+<div class="d-flex justify-content-between mt-3">
+  <div>**Research Coordinator**, Barts Cancer Institute <br> *Queen Mary University, London, UK*</div>
+  <div class="text-end text-muted">2020–2022</div>
+</div>
+<small>Project: UK COVID and Gynaecological Cancer Study (UKCOGS) <br> British Gynaecological Cancer Society grant no. EMSG1L5R; PIs Ranjit Manchanda, Sadaf Ghaem-Maghami and Sean Kehoe</small>
+
+<div class="d-flex justify-content-between mt-3">
+  <div>**Clinical Research Coordinator**, Department of Epidemiology & Biostatistics <br> *Memorial Sloan Kettering Cancer Center, New York City, USA*</div>
+  <div class="text-end text-muted">2017–2019</div>
+</div>
+<small>Project: MSKCC Pancreatic Tumor Registry <br> PIs Mengmeng Du and Robert Kurtz</small>
+
+<div class="d-flex justify-content-between mt-3">
+  <div>**Undergraduate Research Assistant**, Department of Pediatrics <br> *University of Rochester Medical Center, Rochester NY, USA*</div>
+  <div class="text-end text-muted">2013–2016</div>
+</div>
+<small>Project: School-Based Telemedicine Enhanced Asthma Management (SB-TEAM) <br> NHLBI grant no. R01HL079954; PI Jill Halterman</small>
+
+## Additional Experience
+
+<div class="d-flex justify-content-between">
+  <div>**Facilitator**, Epidemiology MSc Pentacell Programme <br> *The London School of Hygiene and Tropical Medicine, London, UK*</div>
+  <div class="text-end text-muted">2021</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>**Programme Representative**, MSc Epidemiology <br> *The London School of Hygiene and Tropical Medicine, London, UK*</div>
+  <div class="text-end text-muted">2019–2020</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>**Patient Care Coordinator**, Department of Medicine <br> *Memorial Sloan Kettering Cancer Center, New York City, USA*</div>
+  <div class="text-end text-muted">2016–2017</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>**EMT**, Medical Emergency Response Team <br> *University of Rochester, Rochester NY, USA*</div>
+  <div class="text-end text-muted">2013–2016</div>
+</div>
+
+## Awards & Scholarships
+
+<div class="d-flex justify-content-between">
+  <div>Teaching Fellowship, Columbia University Center for Teaching and Learning</div>
+  <div class="text-end text-muted">2025–2026</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>Department of Epidemiology EpiSummer Travel Fund Award <br> <small>Columbia University Mailman School of Public Health</small></div>
+  <div class="text-end text-muted">2024</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>Student Conference and Leadership Experience (SCALE) Fund Award <br> <small>Columbia University Mailman School of Public Health</small></div>
+  <div class="text-end text-muted">2024</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>MSc awarded with Merit <br> <small>The London School of Hygiene and Tropical Medicine</small></div>
+  <div class="text-end text-muted">2020</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>BA awarded with Distinction <br> <small>University of Rochester</small></div>
+  <div class="text-end text-muted">2016</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>Dean's List <br> <small>University of Rochester</small></div>
+  <div class="text-end text-muted">2013–2016</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>Prince Street Scholarship <br> <small>University of Rochester</small></div>
+  <div class="text-end text-muted">2012–2016</div>
+</div>
+
+## Fellowships & Grant Support
+
+**Pending**
+
+<div class="d-flex justify-content-between mt-2">
+  <div>The interaction between exposures to particulate air pollution and noise in shaping risk for adverse birth outcomes <br> <small>National Institute of Environmental Health Sciences · Grant no. 1F31ES038465-01A1 · Impact score: 15 · Role: PI</small></div>
+  <div class="text-end text-muted">2026–</div>
+</div>
+
+**Completed**
+
+<div class="d-flex justify-content-between mt-2">
+  <div>T32 Fellowship for Advanced Training in Environmental Health and Data Science <br> <small>National Institute of Environmental Health Sciences · Grant no. 5T32ES007322-22 <br> PIs: Pam Factor-Litvak, Matt Perzanowski, Gary Miller · Role: Pre-doctoral trainee</small></div>
+  <div class="text-end text-muted">2022–2024</div>
+</div>
+
+## Presentations
+
+**Oral Presentations**
+
+* Itzkowitz NG, Quinn JW, Neckerman KM, Kinsey EW, Mooney SJ, Bader MDM, Lovasi GS, Rundle AG. The Association Between Nightlife Districts and Pedestrian Fatality. *The Society for Advancement of Violence and Injury Research Annual Conference*, 2026; Providence, Rhode Island USA.
+* Aircraft noise and cardiovascular morbidity and mortality around Heathrow Airport: a case-crossover study. *15th Annual UK and Ireland Occupational and Environmental Epidemiology Conference*, April 2022; virtual.
+* Reduced Noise Impacts on Short-Term Aircraft Noise and Cardiovascular Outcomes (RISTANCO) — Dissemination and Implementation. *NIHR-HPRUs & MRC Public Community Oversight Group Meeting*, September 2021.
+
+**Posters**
+
+* Itzkowitz NG, Mills C, Morrison CN, McCloskey D, Lestou V, Rundle AG. Examining Trends and Disparities in Naloxone Administration during Emergency Medical Services Response for Opioid Overdose, 2019–2023. *American Public Health Association Annual Meeting*, 2025; Washington, DC.
+* Itzkowitz NG, Quinn JW, Neckerman KM, Kinsey EW, Mooney SJ, Bader MDM, Lovasi GS, Rundle AG. The Association Between Nightlife Districts and Pedestrian Fatality: A Location-Based Case-Control Analysis. *International Society of Environmental Epidemiology 37th Annual Conference*, 2025; Atlanta, Georgia USA.
+* Itzkowitz NG, Quinn JW, Kinsey EW, Neckerman KM, Rundle AG. The Utility of SaTScan to identify and map nightlife districts across the USA. *International Society of Environmental Epidemiology 36th Annual Conference*, 2024; Santiago, Chile.
+* Eminson K, Atilola G, Gong X, Jephcote C, Itzkowitz NG, Adams K, Captur G, Blangiardo M, Gulliver J, Hansell AL. Recent studies of Aircraft Noise and Cardiovascular Outcomes in the UK. *International Society of Environmental Epidemiology 35th Annual Conference*, 2023; Kaohsiung, Taiwan.
+* Itzkowitz NG, Gong X, Gulliver J, Jephcote C, Adams K, Hansell AL, Blangiardo M. Aircraft noise and cardiovascular morbidity and mortality around Heathrow Airport: a case-crossover study. *International Society of Environmental Epidemiology 34th Annual Conference*, 2022; Athens, Greece.
+* Gong X, Itzkowitz NG, Adams K, Jephcote C, Blangiardo M, Gulliver J, Hansell AL. Association between aircraft noise levels and deprivation. *INTER-NOISE and NOISE-CON Congress and Conference Proceedings*, 2022; Glasgow, Scotland.
+
+## Teaching Experience
+
+<div class="d-flex justify-content-between">
+  <div>**Teaching Assistant**, Environmental Epidemiology <br> <small>MSPH Department of Epidemiology</small></div>
+  <div class="text-end text-muted">2025</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>**Guest Lecturer**, Study Design in Epidemiology — *Ecological Studies* <br> <small>MSPH Department of Epidemiology</small></div>
+  <div class="text-end text-muted">2025</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>**Guest Lecturer**, Environmental Epidemiology — *Case Study: Environmental Noise* <br> <small>MSPH Department of Epidemiology</small></div>
+  <div class="text-end text-muted">2025</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>**Teaching Assistant**, Spatial Epidemiology <br> <small>MSPH Department of Epidemiology</small></div>
+  <div class="text-end text-muted">2024</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>**Guest Lecturer**, Spatial Epidemiology — *Spatial Ecological Studies* <br> <small>MSPH Department of Epidemiology</small></div>
+  <div class="text-end text-muted">2024</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>**Workshop Fellow**, R Code Rigor and Reproducibility <br> <small>MSPH Department of Environmental Health Sciences</small></div>
+  <div class="text-end text-muted">2024</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>**Teaching Assistant**, Principles of Epidemiology III <br> <small>MSPH Department of Epidemiology</small></div>
+  <div class="text-end text-muted">2023</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>**Teaching Assistant**, Principles of Epidemiology I <br> <small>MSPH Department of Epidemiology</small></div>
+  <div class="text-end text-muted">2022</div>
+</div>
+
+## Professional Memberships
+
+* American Public Health Association (APHA)
+* Society for Epidemiologic Research (SER)
+* Transportation Alternatives (TA)
+* International Congress on the Biological Effects of Noise (ICBEN), non-auditory effects of noise working group
+* Society for Advancement of Violence and Injury Research (SAVIR)
+* International Society for Environmental Epidemiology (ISEE)

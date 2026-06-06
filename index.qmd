@@ -1,0 +1,33 @@
+---
+title: " "
+page-layout: full
+toc: false
+---
+
+```{=html}
+<div class="profile-page">
+
+  <div class="profile-sidebar">
+    <img src="headshot.jpeg" alt="Nicole Itzkowitz" class="profile-photo" />
+    <div class="profile-links">
+      <a href="mailto:ni2267@cumc.columbia.edu">✉ Email me! </a>
+      <a href="https://scholar.google.com/citations?user=ZYujrDAAAAAJ&hl=en" target="_blank">Google Scholar</a>
+      <a href="https://www.scopus.com/authid/detail.uri?authorId=58091836900" target="_blank">Scopus</a>
+      <a href="https://github.com/nicoleitzkowitz" target="_blank">GitHub</a>
+    </div>
+  </div>
+
+  <div class="profile-main">
+    <h1>Nicole Itzkowitz</h1>
+    <p class="profile-affiliation">PhD Candidate, Epidemiology<br>Columbia University Mailman School of Public Health</p>
+    <p class="profile-bio">
+      I am a 4th year PhD candidate in the Department of Epidemiology at the Mailman School of Public Health, and a member of the <a href="https://beh.columbia.edu" target="_blank">Built Environment and Health group</a>. <br>
+      
+      My research focuses on urban environmental and built environment exposures-
+      including traffic infrastructure, noise pollution, and neighborhood, social, and commercial environments- and their
+      relationships with injury and non-communicable disease outcomes. I am interested in how cities are designed and what that means for our health, particularly in the context of car-centricity in the US. 
+    </p>
+  </div>
+
+</div>
+```

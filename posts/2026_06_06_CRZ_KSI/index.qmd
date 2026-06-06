@@ -1,0 +1,46 @@
+---
+title: "The impact of NYC's Congestion Relief Zone on crash outcomes"
+subtitle: "What does the CRZ program mean for road user safety?"
+date: "2026-06-06"
+categories: [Pedestrians, Injury, Quasiexperimental, NYC]
+---
+
+*We recently published this work in the American Journal of Epidemiology- [check it out](https://doi.org/10.1093/aje/kwag090).*
+
+On January 4th, 2025, New York City launched the Congestion Relief Zone (CRZ) - the first congestion pricing program in the United States. Drivers entering Manhattan south of 60th Street now pay between \$1.05 and \$21.60 depending on vehicle type and time of day. Early signs suggest the program is working as intended: congestion is down, travel times have improved, and air pollution within the Zone has decreased. But what does the the program mean for road safety?
+
+## What we did
+
+We compared crash rates inside the CRZ to crash rates in the rest of Manhattan, before and after the program launched, using a difference-in-difference (DiD) design. The DiD leverages the 'natural experiment' that occurs when a policy like the CRZ is implemented- there is a clear pre-implementation and post-implementation period, and in the case of the CRZ, a clearly defined area that received the intervention (i.e., all the streets below 60th street) and an area that did not receive the intervention. The DiD design gets around two of the main threats to validity epidemiologists face when using observational data to make causal inferences: confounding, and temporal trends in the outcome.
+
+The DiD deals with confounding by comparing the treated unit to itself: we can think about it like an experiment of drug X on asthma attacks. We may observe Nicole without drug X and see how many asthma attacks she has in a month. We may then give Nicole drug X, and again see if how many asthma attacks she has in a month. Here, any other factors that might contribute to having an asthma attack will be exactly the same across comparisons: Nicole's age, sex, genetic disposition, smoking history, exposure to household allergens- all the same before drug X, and all the same after drug X. That way, we can be confident that any changes in the number of asthma attacks are due to drug X, and not one of those other factors. In the same vein, comparing the CRZ to itself prior to implementation of the program means all of those factors that influence crash outcomes- the density of pedestrians, the speed limits, the road infrastructure - are all exactly the same: the only thing that's changed is the implementation of the CRZ program, meaning any change in crash outcomes can be causally attributed to the program.
+
+We could stop there and run a simple Interrupted Time Series (ITS) analysis using only data on crashes within the CRZ, but the second benefit of the DiD is that it also addresses temporal trends in the outcome. But let's again think about Nicole and her asthma attacks. We know she's more likely to have issues with asthma when there's a lot of pollen in the air- usually April and May in NYC. If we observe Nicole for the month of May, then give her drug X on June 1st and observe her again for the month of June, we might assume that the reduction in the number of asthma attacks she has in June are due to drug X, when in reality it might just be because there's less pollen in the air. In NYC, we usually see crashes peak in the spring and autumn, and fall in the winter and mid-summer (see the figure below). The CRZ was implemented in January of 2025, when we'd already expect there to be a lower rate of crashes, even if the program hadn't been implemented. By only looking at data from the CRZ (the red line), we might mistakenly attribute the observed decrease in crashes to the program, even though, in reality, it's just normal seasonal fluctuation due to some other, unrelated factors. The DiD uses an untreated control group- in this case, the part of Manhattan that is not within CRZ, as a control, to predict what the trend in crashes in the CRZ would have looked like if the program had not been implemented (in causal inference we call this the counterfactual).
+
+![Monthly count of crashes in the Congestion Relief Zone (crz) and control zone (ctrl), January 2024 - June 2025.](fig1.png)
+
+We looked at crashes from January 2024 through June 2025, using publicly available NYC crash data, and subset by severity (non injurious, serious injury, fatality) and road user type (pedestrians, cyclists, motorists).
+
+## What we found
+
+Overall, the rate of crashes within the CRZ dropped by about 8% after the program launched. But this was largely driven by a significant decrease in minor, non-injurious crashes. For the more serious outcomes- crashes involving injuries, fatalities, pedestrian harm, or cyclist harm- we also saw downward trends, but the reductions were smaller and not statistically significant.
+
+## Why might serious crashes be less affected?
+
+One likely explanation is speed. The whole point of congestion pricing is to reduce traffic, and it appears to be working. But fewer cars on the road can also mean faster-moving cars. Since vehicle speed is one of the strongest predictors of injury severity in a crash, any safety benefit from reduced volume may be partly offset by higher speeds.
+
+There's also a phenomenon in the traffic world called "cushioning" - dense traffic may actually reduce injury severity during crashes because vehicles can't build up as much speed. Relieving that congestion might remove some of that unintended protection.
+
+Cities in Europe where congestion relief zones have been shown to reduce road traffic crashes are also likely to have additional traffic calming measures already in place. For example, since automated speed enforcement is pretty much omnipresent across all of London, there is a big incentive to continue going the speed limit, even when there is less traffic congestion. 
+
+While we didn't explicitly investigate the mediating role of traffic speed (partially because it's actually very difficult to measure!), it is likely an important piece of this puzzle.
+
+## What does this mean?
+
+The CRZ is a Good Public Health Policy in many respects. Cleaner air, less congestion, and now some evidence of fewer crashes. But for New York City to reach its Vision Zero goal of eliminating all traffic deaths and serious injuries, congestion pricing alone isn't going to get us there.
+
+But! we know that red light cameras, leading pedestrian intervals, and traffic calming measures are all low-cost, evidence-based interventions that reduce crash severity. Continuing to prioritize these interventions, in addition to maintaining (and possibly... expanding?) the CRZ, will bring us closer to our Vision Zero goal.
+
+We'll be keeping an eye on new crash data to better understand the longer term impacts of the CRZ on crashes, and are keen to investigate other public health implications of the program, especially including potential unintended consequences in areas outside of the Zone (as our colleagues did in their work on air pollution that was recently picked up by the NYT in this great piece!)
+
+All the data and code used for this project can be found on my GitHub.
