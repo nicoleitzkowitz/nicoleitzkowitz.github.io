@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - "*.qmd"
+    - "posts/**/*.qmd"
 
 website:
   title: "Nicole Itzkowitz"
@@ -12,6 +15,8 @@ website:
         text: CV
       - href: publications.qmd
         text: Publications
+      - href: presentations.qmd
+        text: Presentations
       - href: blog.qmd
         text: Blog
 

@@ -25,7 +25,7 @@ toc: true
 ## Research Experience
 
 <div class="d-flex justify-content-between">
-  <div>**Research Assistant**, Built Environment and Health Research Group <br> *Columbia University Mailman School of Public Health, New York NY, USA*</div>
+  <div>**Graduate Research Assistant**, Built Environment and Health Research Group <br> *Columbia University Mailman School of Public Health, New York NY, USA*</div>
   <div class="text-end text-muted">2023–Present</div>
 </div>
 <small>Project: Identifying alcohol-related and built environment factors that can be modified to prevent pedestrian road traffic death <br> NIAAA grant no. 5R01AA028552-04; PI Andrew Rundle</small>
@@ -85,12 +85,12 @@ toc: true
 
 <div class="d-flex justify-content-between mt-2">
   <div>Department of Epidemiology EpiSummer Travel Fund Award <br> <small>Columbia University Mailman School of Public Health</small></div>
-  <div class="text-end text-muted">2024</div>
+  <div class="text-end text-muted">2024, 2026</div>
 </div>
 
 <div class="d-flex justify-content-between mt-2">
   <div>Student Conference and Leadership Experience (SCALE) Fund Award <br> <small>Columbia University Mailman School of Public Health</small></div>
-  <div class="text-end text-muted">2024</div>
+  <div class="text-end text-muted">2024, 2026</div>
 </div>
 
 <div class="d-flex justify-content-between mt-2">
@@ -115,61 +115,36 @@ toc: true
 
 ## Fellowships & Grant Support
 
-**Pending**
+**Current**
 
 <div class="d-flex justify-content-between mt-2">
-  <div>The interaction between exposures to particulate air pollution and noise in shaping risk for adverse birth outcomes <br> <small>National Institute of Environmental Health Sciences · Grant no. 1F31ES038465-01A1 · Impact score: 15 · Role: PI</small></div>
-  <div class="text-end text-muted">2026–</div>
+  <div>**F31 National Research Service Award Fellowship** <br> *The interaction between exposures to particulate air pollution and noise in shaping risk for adverse birth outcomes* <br> <small>National Institute of Environmental Health Sciences · Grant no. 1F31ES038465-01A1 · Impact score: 15 · Role: PI</small></div>
+  <div class="text-end text-muted">2026–2028</div>
 </div>
 
 **Completed**
 
 <div class="d-flex justify-content-between mt-2">
-  <div>T32 Fellowship for Advanced Training in Environmental Health and Data Science <br> <small>National Institute of Environmental Health Sciences · Grant no. 5T32ES007322-22 <br> PIs: Pam Factor-Litvak, Matt Perzanowski, Gary Miller · Role: Pre-doctoral trainee</small></div>
+  <div>**T32 Pre-Doctoral Fellowship** <br> *Advanced Training in Environmental Health and Data Science* <br> <small>National Institute of Environmental Health Sciences · Grant no. 5T32ES007322-22 <br> PIs: Pam Factor-Litvak, Matt Perzanowski, Gary Miller · Role: Pre-doctoral trainee</small></div>
   <div class="text-end text-muted">2022–2024</div>
 </div>
 
-## Presentations
-
-**Oral Presentations**
-
-* Itzkowitz NG, Quinn JW, Neckerman KM, Kinsey EW, Mooney SJ, Bader MDM, Lovasi GS, Rundle AG. The Association Between Nightlife Districts and Pedestrian Fatality. *The Society for Advancement of Violence and Injury Research Annual Conference*, 2026; Providence, Rhode Island USA.
-* Aircraft noise and cardiovascular morbidity and mortality around Heathrow Airport: a case-crossover study. *15th Annual UK and Ireland Occupational and Environmental Epidemiology Conference*, April 2022; virtual.
-* Reduced Noise Impacts on Short-Term Aircraft Noise and Cardiovascular Outcomes (RISTANCO) — Dissemination and Implementation. *NIHR-HPRUs & MRC Public Community Oversight Group Meeting*, September 2021.
-
-**Posters**
-
-* Itzkowitz NG, Mills C, Morrison CN, McCloskey D, Lestou V, Rundle AG. Examining Trends and Disparities in Naloxone Administration during Emergency Medical Services Response for Opioid Overdose, 2019–2023. *American Public Health Association Annual Meeting*, 2025; Washington, DC.
-* Itzkowitz NG, Quinn JW, Neckerman KM, Kinsey EW, Mooney SJ, Bader MDM, Lovasi GS, Rundle AG. The Association Between Nightlife Districts and Pedestrian Fatality: A Location-Based Case-Control Analysis. *International Society of Environmental Epidemiology 37th Annual Conference*, 2025; Atlanta, Georgia USA.
-* Itzkowitz NG, Quinn JW, Kinsey EW, Neckerman KM, Rundle AG. The Utility of SaTScan to identify and map nightlife districts across the USA. *International Society of Environmental Epidemiology 36th Annual Conference*, 2024; Santiago, Chile.
-* Eminson K, Atilola G, Gong X, Jephcote C, Itzkowitz NG, Adams K, Captur G, Blangiardo M, Gulliver J, Hansell AL. Recent studies of Aircraft Noise and Cardiovascular Outcomes in the UK. *International Society of Environmental Epidemiology 35th Annual Conference*, 2023; Kaohsiung, Taiwan.
-* Itzkowitz NG, Gong X, Gulliver J, Jephcote C, Adams K, Hansell AL, Blangiardo M. Aircraft noise and cardiovascular morbidity and mortality around Heathrow Airport: a case-crossover study. *International Society of Environmental Epidemiology 34th Annual Conference*, 2022; Athens, Greece.
-* Gong X, Itzkowitz NG, Adams K, Jephcote C, Blangiardo M, Gulliver J, Hansell AL. Association between aircraft noise levels and deprivation. *INTER-NOISE and NOISE-CON Congress and Conference Proceedings*, 2022; Glasgow, Scotland.
-
 ## Teaching Experience
 
-<div class="d-flex justify-content-between">
+**Teaching Assistantships**
+
+<div class="d-flex justify-content-between mt-2">
+  <div>**Lead Teaching Assistant**, Principles of Epidemiology III <br> <small>MSPH Department of Epidemiology</small></div>
+  <div class="text-end text-muted">2026</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
   <div>**Teaching Assistant**, Environmental Epidemiology <br> <small>MSPH Department of Epidemiology</small></div>
   <div class="text-end text-muted">2025</div>
 </div>
 
 <div class="d-flex justify-content-between mt-2">
-  <div>**Guest Lecturer**, Study Design in Epidemiology — *Ecological Studies* <br> <small>MSPH Department of Epidemiology</small></div>
-  <div class="text-end text-muted">2025</div>
-</div>
-
-<div class="d-flex justify-content-between mt-2">
-  <div>**Guest Lecturer**, Environmental Epidemiology — *Case Study: Environmental Noise* <br> <small>MSPH Department of Epidemiology</small></div>
-  <div class="text-end text-muted">2025</div>
-</div>
-
-<div class="d-flex justify-content-between mt-2">
   <div>**Teaching Assistant**, Spatial Epidemiology <br> <small>MSPH Department of Epidemiology</small></div>
-  <div class="text-end text-muted">2024</div>
-</div>
-
-<div class="d-flex justify-content-between mt-2">
-  <div>**Guest Lecturer**, Spatial Epidemiology — *Spatial Ecological Studies* <br> <small>MSPH Department of Epidemiology</small></div>
   <div class="text-end text-muted">2024</div>
 </div>
 
@@ -186,6 +161,23 @@ toc: true
 <div class="d-flex justify-content-between mt-2">
   <div>**Teaching Assistant**, Principles of Epidemiology I <br> <small>MSPH Department of Epidemiology</small></div>
   <div class="text-end text-muted">2022</div>
+</div>
+
+**Guest Lectures**
+
+<div class="d-flex justify-content-between mt-2">
+  <div>Study Design in Epidemiology — *Ecological Studies & Quasi-experimental Design* <br> <small>MSPH Department of Epidemiology</small></div>
+  <div class="text-end text-muted">2025</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>Environmental Epidemiology — *Case Studies in Environmental Epidemiology: Environmental Noise* <br> <small>MSPH Department of Epidemiology</small></div>
+  <div class="text-end text-muted">2025</div>
+</div>
+
+<div class="d-flex justify-content-between mt-2">
+  <div>Spatial Epidemiology — *Spatial Ecological Studies* <br> <small>MSPH Department of Epidemiology</small></div>
+  <div class="text-end text-muted">2024</div>
 </div>
 
 ## Professional Memberships

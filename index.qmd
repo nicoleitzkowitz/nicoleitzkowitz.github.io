@@ -12,7 +12,7 @@ toc: false
     <div class="profile-links">
       <a href="mailto:ni2267@cumc.columbia.edu">✉ Email me! </a>
       <a href="https://scholar.google.com/citations?user=ZYujrDAAAAAJ&hl=en" target="_blank">Google Scholar</a>
-      <a href="https://www.scopus.com/authid/detail.uri?authorId=58091836900" target="_blank">Scopus</a>
+      <a href="https://www.linkedin.com/in/nicoleitzkowitz/" target="_blank">LinkedIn</a>
       <a href="https://github.com/nicoleitzkowitz" target="_blank">GitHub</a>
     </div>
   </div>
