@@ -1,0 +1,44 @@
+---
+title: "What are we measuring when we measure noise pollution?"
+subtitle: "A closer look at exposure to noise pollution and birth outcomes in NYC"
+date: "2026-08-18"
+categories: [Noise, NYC, Birth Outcomes]
+---
+
+*I'm really stoked to have recently received an F31 fellowship from the NIEHS to explore how we think about noise as a risk factor for adverse health outcomes, using a ton of cool data from my home city!!*
+
+Before starting my PhD in 2022, I worked as a research assistant at Imperial College on a project looking at the short-term effects of aircraft noise and cardiovascular outcomes around Heathrow Airport (you can read that paper [here](https://pubmed.ncbi.nlm.nih.gov/37329756/)). That project was my first foray into epidemiology at the academic level, and required me to really dive into the literature on noise pollution. In my reading I started to notice these three things that really bugged me, but it took a few years (and a few more graduate epidemiology courses) for me to put them into words. These three 'bugs' later became the foundation of my dissertation work and of this F31 proposal:
+
+[**First:** why is nearly everything we know about noise and health coming from western Europe? I've lived in both NYC and in London, and from my n=1 experience NYC is a much noisier, much more raucous city. Why aren't we doing rigorous noise epi work here?]{.step-label}
+
+[**Second:** what are we measuring when we measure average levels of noise across a specified period of time? Is this what we want to measure?]{.step-label}
+
+[**Third:** Traffic is often the primary source of both noise and air pollution, especially in cities. Most noise studies adjust for air pollution as a confounder (and nearly every air pollution study completely disregards the role of noise). What if their relationship is more complicated than that?]{.step-label}
+
+For this work, I am looking at the association between noise pollution and risk of adverse birth outcomes in New York City as an illustrative example of this larger question of how we measure noise- are we capturing the kind of noise exposure that matters for health, and what happens to our risk estimates when we don't?
+
+## Why we should care about adverse birth outcomes
+
+Preterm birth (being born before 37 weeks) and being small for gestational age (weighing less than expected at birth) are two of the most common complications of pregnancy. Babies born too early or too small are more likely to face developmental disabilities in childhood, and more likely to develop chronic conditions like hypertension, heart disease, diabetes, and even dementia later in life. The US has one of the highest rates of preterm birth among wealthy countries, despite spending an estimated \$2 billion a year just on the medical care associated with preterm delivery, and we spend even more managing chronic illness across the rest of someone's life.
+
+## Noise is an understudied exposure, especially here in the US
+
+We know noise exposure triggers a stress response in the body- there is good evidence of this from both animal and human studies. But compared to something like air pollution, noise has gotten a fraction of the public health research attention, and the evidence on noise and birth outcomes specifically is thin. Much of it comes from occupational settings decades ago, often relying on people self-reporting their own exposure. A 2014 meta-analysis found a significant association between noise and small-for-gestational-age babies, but a weaker, inconclusive one for preterm birth. And critically, very little of this research has been done in the US - almost all of what we know comes from European contexts, which have different housing stock, traffic patterns, and regulatory environments than American cities. Part of what I want to do is just generate high quality, US-based, epidemiologic evidence where almost none currently exists.
+
+## What are we measuring when we measure noise?
+
+Almost every health study that measures noise measures it as an average sound level over some window of time, often 24 hours. But an average, by definition, smooths over variation. A neighborhood with a constant, moderate hum of traffic can have exactly the same average noise level as a quieter neighborhood that gets hit with sudden, jarring bursts throughout the day and night- a siren, a low-flying plane, a car alarm, etc. (anyone who's lived in NYC knows that these are not uncommon experiences). Those two exposures are operationalized exactly the same way, for example, as 55db (see the illustrative example below), but there's good evidence that intermittent bursts are more disruptive to sleep and more likely to provoke a stress response than steady noise at the same average volume.
+
+![](Picture1.png)
+
+This is a measurement error problem: if the thing that actually matters for health is the intermittency, not the average level of the noise, then studies using average noise levels are systematically mismeasuring the exposure. Exposure measurement error is like.. epidemiology 101 what not to do- this can bias results in unpredictable ways, depending on the structure of the error. This means that the evidence generated using average measures might be unreliable- and it also might be a plausible reason why the existing literature on noise and health outcomes looks so mixed and underwhelming- we may simply have been asking average noise levels to answer a question they aren't built to answer.
+
+This is also perhaps a construct validity issue- noise pollution should be considered a *class* of exposures, much like air pollution, that captures a bunch of different components- PM2.5, NOx, etc. Perhaps instead, we need to be more explicit about *which part* of noise pollution we're talking about when we measure and study noise- are we concerned about exposure to a total average over 24 hours? Or are we really interested in intermittent bursts of noise as an exposure? The evidence from the lab suggests the latter is more important for health, yet we continue to use the former to operationalize noise at the population level. 
+
+## Using administrative data to catch what noise estimates miss
+
+Capturing intermittent noise properly is hard. Noise is often modeled- meaning we use a bunch of data and math to predict what the level of noise will be at any given point on a map- at some average metric The US has two publicly available noise models: one is a sort of land use regression generated by the National Parks Service, and one is a physics-based propagation model from the Bureau of Transportation Statistics that provides source-specific noise estimates for road, rail and aircraft noise (there are important differences in and lots of opinions on the way noise is modeled, but I'll save that for another post). But most importantly, notice that the output for each of these models represents some kind of average metric. There is no way to understand if a point on the map is experiencing that smooth, constant 55db, or highly disruptive, intermittent bursts of noise that happen to average out at 55db. 
+
+But deploying enough physical sound monitors to detect sporadic bursts across the entire city isn't realistic, especially for a small-scale trainee grant like an F31 (though if anyone is interested in funding me to do it, I'm listening!). So part of this project is a methodological rough first step at a potential low-cost fix: I'm developing a novel approach that uses existing administrative data as a proxy for where and when these intermittent noise events might be happening. The idea is to turn the wealth of data that NYC already collects into a spatially and temporally granular measure of intermittent noise events, and use that to approximate exposure.
+
+I'm looking forward to sharing more on this work soon!

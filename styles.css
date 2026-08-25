@@ -67,6 +67,11 @@
   color: #333;
 }
 
+/* Slightly enlarged sentences for enumerated points in blog posts (e.g. "First:", "Second:") */
+.step-label {
+  font-size: 1.1em;
+}
+
 /* Responsive: stack on small screens */
 @media (max-width: 640px) {
   .profile-page {
