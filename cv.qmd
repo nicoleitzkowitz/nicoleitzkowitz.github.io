@@ -3,12 +3,12 @@ title: "Curriculum Vitae"
 toc: true
 ---
 
-<a href="Itzkowitz_CV20260722.pdf" target="_blank" class="btn btn-outline-secondary btn-sm mb-4">Download PDF</a>
+<a href="Itzkowitz_CV20261204.pdf" target="_blank" class="btn btn-outline-secondary btn-sm mb-4">Download PDF</a>
 
 ## Education
 
 <div class="d-flex justify-content-between">
-  <div>**PhD, Epidemiology** <br> *Columbia University Mailman School of Public Health, New York NY, USA* <br> <small>Dissertation: Exposure to noise pollution and adverse birth outcomes in NYC <br> Supervisor: Dr. Andrew Rundle</small></div>
+  <div>**PhD, Epidemiology** <br> *Columbia University Mailman School of Public Health, New York NY, USA* <br> <small>Dissertation: Characterizing noise pollution for epidemiologic research: average vs. intermittent noise exposure and implications for birthweight and gestational age in New York City <br> Committee: Drs. Andrew Rundle, Pam Factor-Litvak, Christopher Morrison</small></div>
   <div class="text-end text-muted">2022–Present</div>
 </div>
 
@@ -54,7 +54,7 @@ toc: true
 </div>
 <small>Project: School-Based Telemedicine Enhanced Asthma Management (SB-TEAM) <br> NHLBI grant no. R01HL079954; PI Jill Halterman</small>
 
-## Additional Experience
+## Additional Experience & Service
 
 <div class="d-flex justify-content-between">
   <div>**Facilitator**, Epidemiology MSc Pentacell Programme <br> *The London School of Hygiene and Tropical Medicine, London, UK*</div>
@@ -170,13 +170,13 @@ toc: true
 :::
 
 <div class="d-flex justify-content-between mt-2">
-  <div>Study Design in Epidemiology — *Ecological Studies & Quasi-experimental Design* <br> <small>MSPH Department of Epidemiology</small></div>
-  <div class="text-end text-muted">2025</div>
+  <div>Study Design in Epidemiology — *Ecological Studies & Quasi-experimental Designs* <br> <small>MSPH Department of Epidemiology</small></div>
+  <div class="text-end text-muted">2025, 2026</div>
 </div>
 
 <div class="d-flex justify-content-between mt-2">
   <div>Environmental Epidemiology — *Case Studies in Environmental Epidemiology: Environmental Noise* <br> <small>MSPH Department of Epidemiology</small></div>
-  <div class="text-end text-muted">2025</div>
+  <div class="text-end text-muted">2025, 2026</div>
 </div>
 
 <div class="d-flex justify-content-between mt-2">
