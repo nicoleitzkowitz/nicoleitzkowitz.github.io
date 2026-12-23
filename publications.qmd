@@ -35,9 +35,10 @@ cut the entry from its old section and paste it at the TOP of its new section
 * Rundle AG, **Itzkowitz NG**, Mills CW, McCloskey D, Morrison CN. Differences in Naloxone Administration during Emergency Medical Services Responses to Opioid Overdoses in the United States (2019–2023). *Drug and Alcohol Dependence* (under review).
 * Rundle AG, **Itzkowitz NG**, Mills CW, Morrison CN. Duplication of Treatment Records in the National Emergency Medical Services Information System (NEMSIS) Public Release Datasets: A Research Note. *Annals of Emergency Medicine* (submitted).
 * Gascoigne C, **Itzkowitz NG**, Parkes B, Fecht D, Waller L, Davies B, Blangiardo M, Piel FB. A comparison of small-area smoking prevalence indicators for epidemiological studies in England. *International Journal of Epidemiology* (under review).
-* Rundle AG, **Itzkowitz NG**, Mills CW, McCloskey D, Morrison CN. The incidence and context of multiple administrations of naloxone for treatment of opioid overdoses in the pre-hospital setting. *JAMA Network Open* (submitted).
+
 
 ## In Preparation
 
 * Kinsey D, **Itzkowitz NG**, Bader MDM, Lovasi GS, Branas CC, Quinn JW, Mooney SJ, Rundle AG. The association between proximity to shelter facilities and pedestrian fatality in the United States.
 * Rundle AG, **Itzkowitz NG**, Quinn JW, Kinsey EW, Mooney SJ, Bader MDM, Lovasi GS, Burford KG, Branas CC, Neckerman KM. The Association Between Pedestrian Fatalities and Proximity to Nightlife Venues in the United States.
+* Rundle AG, **Itzkowitz NG**, Mills CW, McCloskey D, Morrison CN. The incidence and context of multiple administrations of naloxone for treatment of opioid overdoses in the pre-hospital setting.

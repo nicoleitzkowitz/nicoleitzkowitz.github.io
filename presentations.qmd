@@ -8,6 +8,10 @@ title: "Presentations"
 * *The Location-Based Case-Control Study Design: Applications to Built Environment and Injury Research.* **University of Washington Harborview Injury Prevention & Research Center Grand Rounds**, July 2026; Seattle, Washington USA.
 * *Reduced Noise Impacts on Short-Term Aircraft Noise and Cardiovascular Outcomes (RISTANCO) — Dissemination and Implementation.* **NIHR-HPRUs & MRC Public Community Oversight Group Meeting**, September 2021; London, UK. <a href="slides/NIHR_HPRU_MRC_OversightGroup_2021_slides.pdf" target="_blank" class="btn btn-outline-secondary btn-sm ms-1">Slides</a>
 
+## Select Lectures
+* *Environmental Noise: Measurement and Implications for Epidemiologic Research*, December 2026; **Department of Epidemiology, Mailman School of Public Health, Columbia University**. <a href="slides/Enviro_lecture_2026_abbv.pdf" target="_blank" class="btn btn-outline-secondary btn-sm ms-1">Slides</a>
+* *Ecological Studies & Quasi-Experimental Designs*, October 2026; **Department of Epidemiology, Mailman School of Public Health, Columbia University**. <a href="slides/Ecological Studies_2026.pdf" target="_blank" class="btn btn-outline-secondary btn-sm ms-1">Slides</a>
+
 ## Conference Presentations
 
 **Oral Presentations**
@@ -20,7 +24,6 @@ title: "Presentations"
 **Select Posters**
 
 * **Itzkowitz NG**, Burford KG, Bader MDM, Kinsey D, Kinsey EW, Lovasi GS, Mooney SJ, Neckerman KM, Quinn JW, Rundle AG. *The role of the built environment in pedestrian safety: Findings from a nationwide location-based case-control study.* **International Society of Environmental Epidemiology 38th Annual Conference**, 2026; Munich, Germany. <a href="posters/ISEE_2026_Peds_poster.pdf" target="_blank" class="btn btn-outline-secondary btn-sm ms-1">Poster</a>
-* **Itzkowitz NG**, Whalen AM, Zadey S. *Traffic-related noise disturbance after implementation of the Congestion Relief Zone in New York City.* **International Society of Environmental Epidemiology 38th Annual Conference**, 2026; Munich, Germany. <a href="posters/ISEE_2026_CRZ_311_poster.pdf" target="_blank" class="btn btn-outline-secondary btn-sm ms-1">Poster</a>
 * **Itzkowitz NG**, Mills C, Morrison CN, McCloskey D, Lestou V, Rundle AG. *Examining Trends and Disparities in Naloxone Administration during Emergency Medical Services Response for Opioid Overdose, 2019–2023.* **American Public Health Association Annual Meeting**, 2025; Washington, DC. <a href="posters/APHA_Poster_10102025.pdf" target="_blank" class="btn btn-outline-secondary btn-sm ms-1">Poster</a>
 * **Itzkowitz NG**, Quinn JW, Neckerman KM, Kinsey EW, Mooney SJ, Bader MDM, Lovasi GS, Rundle AG. *The Association Between Nightlife Districts and Pedestrian Fatality: A Location-Based Case-Control Analysis.* **International Society of Environmental Epidemiology 37th Annual Conference**, 2025; Atlanta, Georgia USA. <a href="posters/ISEE_2025_poster_ID2778.pdf" target="_blank" class="btn btn-outline-secondary btn-sm ms-1">Poster</a>
 * **Itzkowitz NG**, Quinn JW, Kinsey EW, Neckerman KM, Rundle AG. *The Utility of SaTScan to identify and map nightlife districts across the USA.* **International Society of Environmental Epidemiology 36th Annual Conference**, 2024; Santiago, Chile. <a href="posters/ISEE_2024_Poster.pdf" target="_blank" class="btn btn-outline-secondary btn-sm ms-1">Poster</a>
